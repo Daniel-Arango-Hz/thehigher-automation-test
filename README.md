@@ -47,9 +47,6 @@ export ASSESSMENT_ADMIN_PASSWORD="tu-clave"
 export ASSESSMENT_QUESTION_LIMIT="1"
 ```
 
-Los scripts anteriores contenían credenciales en el código. Si alguna era real
-y el repositorio se compartió, rótala: eliminarla de los archivos actuales no
-la elimina del historial de Git.
 
 Variables disponibles por flujo:
 
